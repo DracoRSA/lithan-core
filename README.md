@@ -16,7 +16,7 @@ Repository: [https://github.com/DracoRSA/lithan-core](https://github.com/DracoRS
 | **Lithan.Core.TestUtilities** | Test construction helpers, random value generation, `MethodTestHelper`, `ThreadLocalRandom` |
 | **Lithan.Core.TestUtilities.XUnit** | xUnit-focused helpers — constructor/property/method/attribute validation and assert extensions |
 
-Target framework: **.NET 10**.
+Target frameworks: **.NET 10** and **.NET 11**.
 
 Package versions are published from `master` as `{major}.{minor}.{build}` (major/minor from the project file; patch from the CI build number).
 
